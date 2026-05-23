@@ -1,0 +1,7 @@
+** Error: (vlog-7) Failed to open -f file "compile.f" in read mode.
+No such file or directory. (errno = ENOENT)
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 13:48:05 on May 23,2026
+vlog -sv -O0 "+acc=rn" -f compile.f 
+End time: 13:48:05 on May 23,2026, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0
